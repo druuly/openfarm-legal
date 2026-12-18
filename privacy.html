@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenFarm Privacy Policy</title>
+<style>
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem;color:#1a1a1a;background:#fff}
+h1{font-size:1.8rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}
+a{color:#0b57d0}.meta{color:#555}
+@media (prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}a{color:#8ab4f8}.meta{color:#aaa}}
+</style>
+</head>
+<body>
+<h1>OpenFarm Privacy Policy</h1>
+<p class="meta">Last updated: 2026-12-18</p>
+
+<p>OpenFarm runs on your own machine. The operator, Oscar Euceda, does not run a server that receives your data and cannot see it.</p>
+
+<h2>1. Data collected and where it comes from</h2>
+<ul>
+<li><strong>From TikTok:</strong> basic profile information (scopes user.info.basic and user.info.profile), your video list (video.list), and OAuth access tokens. OpenFarm also uploads and publishes content through your account (video.upload and video.publish).</li>
+<li><strong>From Instagram (Meta):</strong> your account identity, OAuth access tokens, and the ability to publish carousels to your account.</li>
+<li><strong>From Pinterest:</strong> public search results (image URLs and metadata). No Pinterest login is used.</li>
+<li><strong>From you:</strong> slideshow content, captions, schedules and automation settings that you or your connected AI assistant create.</li>
+</ul>
+
+<h2>2. How data is used</h2>
+<p>Data is used only to run the features you ask for: connecting your accounts, rendering slideshows, posting or drafting them, running schedules, and showing post status and metrics in the local web interface. There is no advertising, no third-party analytics, no profiling, and no sale of data.</p>
+
+<h2>3. Where data is stored</h2>
+<p>Everything is stored locally on your machine in a SQLite database and image files in the OpenFarm data directory. Nothing is stored on any server run by the operator. To let TikTok and Instagram download slide images, OpenFarm serves rendered images from your machine at a public HTTPS address that you set up. Those images are reachable at that address while it is online.</p>
+
+<h2>4. Who data is shared with</h2>
+<p>Data is sent only to TikTok, Instagram/Meta and Pinterest, and only as needed to function: slides, captions and tokens go to TikTok and Instagram to post, and search queries go to Pinterest. Their handling of data is governed by their own privacy policies. Data is not shared with anyone else.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>Data stays on your machine until you delete it. You can delete slideshows and disconnect accounts in the app. Deleting the local data directory removes everything OpenFarm stored.</p>
+
+<h2>6. Security</h2>
+<p>OAuth access tokens are stored locally in plain text in the database. Anyone with access to your machine or data directory can read them. Protect your computer and the data directory, do not share or commit them, and revoke access if you think a token has leaked.</p>
+
+<h2>7. Children</h2>
+<p>OpenFarm is not meant for children. You must be at least 13 years old, or older if TikTok, Instagram or your local law sets a higher minimum age.</p>
+
+<h2>8. Your rights and revoking access</h2>
+<p>You control all the data. You can disconnect an account in the app, revoke OpenFarm's access in TikTok (Settings, Security and permissions, Apps and services) and Instagram (Settings, Apps and websites), and delete the local data directory. Because the operator holds none of your data, there is nothing to request from the operator. Requests about data held by TikTok, Meta or Pinterest go to those companies.</p>
+
+<h2>9. Changes</h2>
+<p>This policy may be updated. The date above shows the latest version.</p>
+
+<h2>10. Contact</h2>
+<p>Questions go to the repository Issues page below.</p>
+
+<p class="meta">Contact: open an issue at <a href="https://github.com/druuly/openfarm-legal/issues">https://github.com/druuly/openfarm-legal/issues</a>. Please do not post secrets or access tokens in issues.</p>
+<p><a href="index.html">Back</a></p>
+</body>
+</html>
